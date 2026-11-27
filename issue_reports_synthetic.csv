@@ -1,0 +1,436 @@
+report_id,date_reported,college,building,room,issue_description,issue_category,priority,status,date_resolved
+SYN-0001,2023-08-04,College of Engineering,Building C,C-106,projector in C-106 no signal,Audio-Visual,Low,Resolved,2023-08-10
+SYN-0002,2023-08-06,College of Computing,Building B,B-106,"init kaayo sa B-106, walay hangin",Ventilation,Medium,Pending,
+SYN-0003,2023-08-08,College of Education,Building A,A-102,sira ang flush sa CR sa A-102,Plumbing,High,Resolved,2023-08-12
+SYN-0004,2023-08-11,College of Computing,Building B,B-104,naay ipis sa B-104,Other,Low,Resolved,2023-08-31
+SYN-0005,2023-08-12,College of Education,Building A,A-104,ang outlet sa A-104 dili mugana,Electrical,Low,Resolved,2023-08-15
+SYN-0006,2023-08-19,College of Education,Building A,A-104,"broken ceiling fan in A-104, init kaayo",Ventilation,Low,Resolved,2023-09-04
+SYN-0007,2023-08-20,College of Education,Building A,A-104,dili mugana ang projector sa A-104,Audio-Visual,Low,Resolved,2023-08-24
+SYN-0008,2023-08-20,College of Engineering,Building C,C-105,ang HDMI cable sa C-105 naputol,Audio-Visual,Low,Pending,
+SYN-0009,2023-08-22,College of Agriculture,Building D,D-102,"broken ceiling fan in D-102, init kaayo",Ventilation,Low,In Progress,
+SYN-0010,2023-08-26,College of Engineering,Building C,C-103,kulang ang armchairs sa C-103,Furniture,Low,Resolved,2023-08-29
+SYN-0011,2023-09-01,College of Education,Building A,A-103,broken chair in A-103,Furniture,Medium,Pending,
+SYN-0012,2023-09-04,College of Engineering,Building C,C-103,broken window glass in C-103,Structural,Low,Pending,
+SYN-0013,2023-09-06,College of Engineering,Building C,C-102,kulang ang armchairs sa C-102,Furniture,Low,In Progress,
+SYN-0014,2023-09-08,College of Business,Building E,E-104,busted light bulb in E-104,Electrical,Low,Resolved,2023-09-30
+SYN-0015,2023-09-08,College of Education,Building A,A-106,palihug check sa A-106,Furniture,Low,Resolved,2023-09-28
+SYN-0016,2023-09-12,College of Agriculture,Building D,D-107,nahulog ang whiteboard sa D-107,Furniture,Low,Resolved,2023-10-01
+SYN-0017,2023-09-15,College of Agriculture,Building D,D-103,sira ang flush sa CR sa D-103,Plumbing,Low,Pending,
+SYN-0018,2023-09-15,College of Agriculture,Building D,D-108,projector in D-108 no signal,Audio-Visual,Low,Resolved,2023-09-18
+SYN-0019,2023-09-21,College of Agriculture,Building D,D-108,naay ipis sa D-108,Other,Medium,In Progress,
+SYN-0020,2023-09-23,College of Education,Building A,A-106,problema sa A-106,Audio-Visual,Low,In Progress,
+SYN-0021,2023-09-27,College of Agriculture,Building D,D-106,broken chair in D-106,Furniture,Low,In Progress,
+SYN-0022,2023-10-01,College of Education,Building A,A-108,sira ang electric fan sa A-108,Ventilation,Medium,Resolved,2023-10-16
+SYN-0023,2023-10-02,College of Education,Building A,A-101,sira ang electric fan sa A-101,Ventilation,High,Resolved,2023-10-07
+SYN-0024,2023-10-06,College of Education,Building A,A-108,walay basurahan sa A-108,Other,Low,Resolved,2023-10-13
+SYN-0025,2023-10-06,College of Education,Building A,A-102,hugaw kaayo ang A-102,Other,Medium,In Progress,
+SYN-0026,2023-10-12,College of Agriculture,Building D,D-106,kulang ang armchairs sa D-106,Furniture,Low,Resolved,2023-10-27
+SYN-0027,2023-10-14,College of Education,Building A,A-102,projector in A-102 no signal,Audio-Visual,Medium,Resolved,2023-11-04
+SYN-0028,2023-10-14,College of Education,Building A,A-104,nag-agas ang gripo sa CR duol sa A-104,Plumbing,Medium,In Progress,
+SYN-0029,2023-10-17,College of Computing,Building B,B-105,dili mulupad ang electric fan sa B-105,Ventilation,Medium,Resolved,2023-10-31
+SYN-0030,2023-10-19,College of Education,Building A,A-106,sira ang flush sa CR sa A-106,Plumbing,Low,Resolved,2023-11-11
+SYN-0031,2023-10-20,College of Education,Building A,A-104,ang aircon sa A-104 dili cold,Ventilation,Low,In Progress,
+SYN-0032,2023-10-21,College of Computing,Building B,B-101,blurry ang projector sa B-101,Audio-Visual,Low,Resolved,2023-10-24
+SYN-0033,2023-10-26,College of Agriculture,Building D,D-106,naay ipis sa D-106,Other,Low,Resolved,2023-10-30
+SYN-0034,2023-10-26,College of Business,Building E,E-103,loose desk legs sa E-103,Furniture,Medium,Resolved,2023-11-12
+SYN-0035,2023-10-27,College of Education,Building A,A-106,kulang ang armchairs sa A-106,Furniture,Medium,Resolved,2023-11-04
+SYN-0036,2023-10-27,College of Education,Building A,A-104,dili ma-lock ang pultahan sa A-104,Structural,Medium,Resolved,2023-11-18
+SYN-0037,2023-11-07,College of Education,Building A,A-102,dili mugana ang projector sa A-102,Audio-Visual,Medium,Pending,
+SYN-0038,2023-11-07,College of Agriculture,Building D,D-103,flickering lights sa D-103,Electrical,Medium,Resolved,2023-12-01
+SYN-0039,2023-11-10,College of Computing,Building B,B-106,ang aircon sa B-106 dili cold,Ventilation,Low,Resolved,2023-11-21
+SYN-0040,2023-11-13,College of Agriculture,Building D,D-103,sira ang electric fan sa D-103,Ventilation,Low,Resolved,2023-12-04
+SYN-0041,2023-11-15,College of Business,Building E,E-101,dili mulupad ang electric fan sa E-101,Ventilation,Low,In Progress,
+SYN-0042,2023-11-15,College of Computing,Building B,B-101,ang outlet sa B-101 dili mugana,Electrical,Medium,In Progress,
+SYN-0043,2023-11-16,College of Computing,Building B,B-106,palihug check sa B-106,Electrical,Low,Resolved,2023-11-22
+SYN-0044,2023-11-16,College of Agriculture,Building D,D-103,nag-agas ang gripo sa CR duol sa D-103,Plumbing,Medium,Resolved,2023-11-23
+SYN-0045,2023-11-24,College of Agriculture,Building D,D-106,naguba ang armchair sa D-106,Furniture,Medium,Resolved,2023-12-04
+SYN-0046,2023-11-25,College of Computing,Building B,B-101,dili mulupad ang electric fan sa B-101,Ventilation,Medium,Resolved,2023-12-15
+SYN-0047,2023-11-25,College of Engineering,Building C,C-104,dili mulupad ang electric fan sa C-104,Ventilation,Low,Pending,
+SYN-0048,2023-11-26,College of Education,Building A,A-107,"broken ceiling fan in A-107, init kaayo",Ventilation,Low,Resolved,2023-12-02
+SYN-0049,2023-12-02,College of Agriculture,Building D,D-103,sira ang speaker sa D-103,Audio-Visual,Low,Resolved,2023-12-06
+SYN-0050,2023-12-03,College of Education,Building A,A-101,busted light bulb in A-101,Electrical,Medium,In Progress,
+SYN-0051,2023-12-07,College of Education,Building A,A-101,dili mugana ang projector sa A-101,Audio-Visual,Low,Resolved,2023-12-20
+SYN-0052,2023-12-10,College of Engineering,Building C,C-106,broken window glass in C-106,Structural,Medium,Resolved,2023-12-21
+SYN-0053,2023-12-13,College of Computing,Building B,B-108,sira ang speaker sa B-108,Audio-Visual,Medium,Resolved,2023-12-18
+SYN-0054,2023-12-13,College of Agriculture,Building D,D-103,nag-spark ang switch sa D-103,Electrical,Medium,In Progress,
+SYN-0055,2023-12-14,College of Education,Building A,A-101,electric fan sa A-101 naghimo og kasaba,Ventilation,Low,Resolved,2023-12-17
+SYN-0056,2023-12-21,College of Business,Building E,E-103,naguba ang armchair sa E-103,Furniture,Medium,Pending,
+SYN-0057,2023-12-22,College of Engineering,Building C,C-106,clogged sink near C-106,Plumbing,High,Resolved,2023-12-24
+SYN-0058,2023-12-23,College of Business,Building E,E-102,busted light bulb in E-102,Electrical,Low,Resolved,2024-01-05
+SYN-0059,2023-12-24,College of Business,Building E,E-102,walay display ang projector sa E-102,Audio-Visual,Low,In Progress,
+SYN-0060,2024-01-01,College of Computing,Building B,B-107,hugaw kaayo ang B-107,Electrical,Medium,Resolved,2024-01-22
+SYN-0061,2024-01-03,College of Business,Building E,E-106,sira ang electric fan sa E-106,Ventilation,Medium,In Progress,
+SYN-0062,2024-01-03,College of Engineering,Building C,C-103,nag-tulo ang atop sa C-103,Structural,High,Resolved,2024-01-11
+SYN-0063,2024-01-04,College of Business,Building E,E-105,leaking faucet near E-105,Plumbing,High,Resolved,2024-01-05
+SYN-0064,2024-01-07,College of Computing,Building B,B-107,sira ang lamesa sa teacher sa B-107,Furniture,Low,Pending,
+SYN-0065,2024-01-07,College of Engineering,Building C,C-101,sira ang speaker sa C-101,Audio-Visual,Medium,Resolved,2024-01-26
+SYN-0066,2024-01-08,College of Business,Building E,E-105,roof leak in E-105 when it rains,Structural,High,Resolved,2024-01-11
+SYN-0067,2024-01-09,College of Agriculture,Building D,D-103,gi-crack ang dingding sa D-103,Structural,High,Resolved,2024-01-13
+SYN-0068,2024-01-10,College of Business,Building E,E-103,sira ang pultahan sa E-103,Structural,High,In Progress,
+SYN-0069,2024-01-11,College of Business,Building E,E-102,broken chair in E-102,Furniture,Low,Resolved,2024-01-27
+SYN-0070,2024-01-13,College of Agriculture,Building D,D-105,roof leak in D-105 when it rains,Structural,Medium,Pending,
+SYN-0071,2024-01-13,College of Education,Building A,A-107,walay basurahan sa A-107,Other,High,Resolved,2024-01-17
+SYN-0072,2024-01-21,College of Business,Building E,E-106,ang outlet sa E-106 dili mugana,Electrical,High,Pending,
+SYN-0073,2024-01-21,College of Agriculture,Building D,D-106,dili mulupad ang electric fan sa D-106,Ventilation,Medium,Resolved,2024-01-22
+SYN-0074,2024-01-22,College of Business,Building E,E-108,leaking faucet near E-108,Plumbing,Medium,Resolved,2024-02-02
+SYN-0075,2024-01-24,College of Engineering,Building C,C-103,sira ang flush sa CR sa C-103,Plumbing,Low,Resolved,2024-02-12
+SYN-0076,2024-01-26,College of Computing,Building B,B-108,flickering lights sa B-108,Electrical,Medium,Resolved,2024-02-13
+SYN-0077,2024-02-02,College of Engineering,Building C,C-108,walay kuryente ang outlet sa C-108,Electrical,High,Resolved,2024-02-11
+SYN-0078,2024-02-06,College of Engineering,Building C,C-103,"broken ceiling fan in C-103, init kaayo",Ventilation,Medium,Resolved,2024-02-20
+SYN-0079,2024-02-08,College of Engineering,Building C,C-107,kulang ang armchairs sa C-107,Furniture,Low,Resolved,2024-02-22
+SYN-0080,2024-02-12,College of Engineering,Building C,C-103,clogged sink near C-103,Plumbing,High,Resolved,2024-02-18
+SYN-0081,2024-02-12,College of Engineering,Building C,C-105,"broken ceiling fan in C-105, init kaayo",Ventilation,Low,Resolved,2024-03-01
+SYN-0082,2024-02-12,College of Engineering,Building C,C-105,walay kuryente ang outlet sa C-105,Electrical,Medium,Resolved,2024-02-29
+SYN-0083,2024-02-23,College of Agriculture,Building D,D-101,naguba ang armchair sa D-101,Furniture,Medium,Resolved,2024-02-25
+SYN-0084,2024-02-23,College of Engineering,Building C,C-108,dili mulupad ang electric fan sa C-108,Ventilation,Medium,Resolved,2024-03-06
+SYN-0085,2024-03-05,College of Agriculture,Building D,D-104,roof leak in D-104 when it rains,Structural,High,Resolved,2024-03-10
+SYN-0086,2024-03-10,College of Education,Building A,A-107,naguba ang armchair sa A-107,Furniture,Medium,Resolved,2024-03-28
+SYN-0087,2024-03-10,College of Education,Building A,A-108,sira ang speaker sa A-108,Audio-Visual,Low,Resolved,2024-03-14
+SYN-0088,2024-03-12,College of Agriculture,Building D,D-103,walay basurahan sa D-103,Other,Medium,Resolved,2024-03-23
+SYN-0089,2024-03-12,College of Education,Building A,A-105,nag-spark ang switch sa A-105,Electrical,High,Pending,
+SYN-0090,2024-03-17,College of Education,Building A,A-101,"init kaayo sa A-101, walay hangin",Ventilation,Low,Resolved,2024-04-03
+SYN-0091,2024-03-22,College of Business,Building E,E-108,sira ang speaker sa E-108,Audio-Visual,Medium,In Progress,
+SYN-0092,2024-03-24,College of Business,Building E,E-108,flickering lights sa E-108,Electrical,Medium,Resolved,2024-04-13
+SYN-0093,2024-03-26,College of Computing,Building B,B-101,clogged sink near B-101,Plumbing,Low,Resolved,2024-04-06
+SYN-0094,2024-04-01,College of Agriculture,Building D,D-104,ang outlet sa D-104 dili mugana,Electrical,Low,In Progress,
+SYN-0095,2024-04-05,College of Computing,Building B,B-106,nahulog ang whiteboard sa B-106,Furniture,Low,Resolved,2024-04-12
+SYN-0096,2024-04-08,College of Business,Building E,E-106,projector in E-106 no signal,Audio-Visual,High,Pending,
+SYN-0097,2024-04-09,College of Education,Building A,A-106,projector in A-106 no signal,Audio-Visual,Low,Resolved,2024-04-12
+SYN-0098,2024-04-09,College of Computing,Building B,B-106,walay basurahan sa B-106,Other,Medium,Resolved,2024-04-24
+SYN-0099,2024-04-13,College of Computing,Building B,B-103,ang outlet sa B-103 dili mugana,Electrical,High,Pending,
+SYN-0100,2024-04-14,College of Computing,Building B,B-103,ang aircon sa B-103 dili cold,Ventilation,Low,Resolved,2024-05-03
+SYN-0101,2024-04-15,College of Education,Building A,A-106,"sira ang ilaw sa A-106, dili mosiga",Electrical,High,Pending,
+SYN-0102,2024-04-20,College of Education,Building A,A-106,sira ang electric fan sa A-106,Furniture,Medium,Resolved,2024-04-28
+SYN-0103,2024-04-26,College of Engineering,Building C,C-107,"init kaayo sa C-107, walay hangin",Ventilation,Medium,Pending,
+SYN-0104,2024-05-01,College of Education,Building A,A-108,hugaw kaayo ang A-108,Other,Medium,Resolved,2024-05-03
+SYN-0105,2024-05-01,College of Education,Building A,A-104,"init kaayo sa A-104, walay hangin",Structural,Medium,Resolved,2024-05-22
+SYN-0106,2024-05-03,College of Agriculture,Building D,D-104,loose desk legs sa D-104,Furniture,Low,Resolved,2024-05-26
+SYN-0107,2024-05-06,College of Education,Building A,A-101,kulang ang armchairs sa A-101,Furniture,High,Resolved,2024-05-09
+SYN-0108,2024-05-06,College of Computing,Building B,B-105,palihug check sa B-105,Ventilation,Low,Resolved,2024-05-25
+SYN-0109,2024-05-07,College of Education,Building A,A-108,sira ang lamesa sa teacher sa A-108,Furniture,Medium,Pending,
+SYN-0110,2024-05-08,College of Education,Building A,A-104,nag-spark ang switch sa A-104,Electrical,High,In Progress,
+SYN-0111,2024-05-09,College of Computing,Building B,B-105,walay display ang projector sa B-105,Audio-Visual,Low,Resolved,2024-05-10
+SYN-0112,2024-05-17,College of Computing,Building B,B-105,problema sa B-105,Electrical,High,Resolved,2024-05-25
+SYN-0113,2024-05-21,College of Business,Building E,E-102,busted light bulb in E-102,Electrical,Medium,Pending,
+SYN-0114,2024-05-21,College of Computing,Building B,B-107,ang outlet sa B-107 dili mugana,Electrical,Medium,Resolved,2024-06-10
+SYN-0115,2024-05-22,College of Education,Building A,A-104,blurry ang projector sa A-104,Audio-Visual,Low,Resolved,2024-06-08
+SYN-0116,2024-05-22,College of Engineering,Building C,C-103,problema sa C-103,Audio-Visual,Medium,Pending,
+SYN-0117,2024-05-23,College of Agriculture,Building D,D-105,naguba ang armchair sa D-105,Furniture,Low,Resolved,2024-05-24
+SYN-0118,2024-05-25,College of Business,Building E,E-102,"broken ceiling fan in E-102, init kaayo",Plumbing,Low,Resolved,2024-06-10
+SYN-0119,2024-05-26,College of Education,Building A,A-101,broken window glass in A-101,Structural,Medium,Resolved,2024-06-10
+SYN-0120,2024-06-04,College of Computing,Building B,B-104,"problema sa B-104, palihug check",Other,Low,Resolved,2024-06-10
+SYN-0121,2024-06-04,College of Agriculture,Building D,D-107,palihug check sa D-107,Audio-Visual,Medium,Resolved,2024-06-06
+SYN-0122,2024-06-06,College of Business,Building E,E-108,busted light bulb in E-108,Electrical,Medium,Resolved,2024-06-10
+SYN-0123,2024-06-07,College of Education,Building A,A-108,walay display ang projector sa A-108,Audio-Visual,Low,Pending,
+SYN-0124,2024-06-08,College of Agriculture,Building D,D-108,gi-crack ang dingding sa D-108,Structural,Low,Resolved,2024-06-22
+SYN-0125,2024-06-10,College of Business,Building E,E-107,sira ang flush sa CR sa E-107,Plumbing,Medium,Pending,
+SYN-0126,2024-06-11,College of Engineering,Building C,C-103,sira ang electric fan sa C-103,Ventilation,Low,Resolved,2024-06-22
+SYN-0127,2024-06-13,College of Agriculture,Building D,D-107,nag-spark ang switch sa D-107,Electrical,Medium,Resolved,2024-07-04
+SYN-0128,2024-06-15,College of Engineering,Building C,C-103,walay kuryente ang outlet sa C-103,Electrical,Low,Resolved,2024-07-07
+SYN-0129,2024-06-20,College of Engineering,Building C,C-103,ang HDMI cable sa C-103 naputol,Audio-Visual,Low,In Progress,
+SYN-0130,2024-06-23,College of Business,Building E,E-108,"init kaayo sa E-108, walay hangin",Ventilation,Medium,Resolved,2024-07-07
+SYN-0131,2024-06-24,College of Agriculture,Building D,D-107,dili mulupad ang electric fan sa D-107,Ventilation,High,Resolved,2024-06-26
+SYN-0132,2024-07-01,College of Agriculture,Building D,D-108,sira sa D-108,Ventilation,Medium,Resolved,2024-07-11
+SYN-0133,2024-07-10,College of Engineering,Building C,C-108,broken chair in C-108,Furniture,Medium,Resolved,2024-07-19
+SYN-0134,2024-07-18,College of Business,Building E,E-102,dili mulupad ang electric fan sa E-102,Ventilation,Low,Resolved,2024-08-05
+SYN-0135,2024-07-19,College of Computing,Building B,B-105,hugaw kaayo ang B-105,Other,Medium,Resolved,2024-07-26
+SYN-0136,2024-08-01,College of Engineering,Building C,C-106,"broken ceiling fan in C-106, init kaayo",Ventilation,High,In Progress,
+SYN-0137,2024-08-01,College of Education,Building A,A-102,gi-crack ang dingding sa A-102,Structural,Medium,Resolved,2024-08-05
+SYN-0138,2024-08-07,College of Engineering,Building C,C-107,gi-crack ang dingding sa C-107,Structural,High,Resolved,2024-08-16
+SYN-0139,2024-08-09,College of Computing,Building B,B-104,sira ang electric fan sa B-104,Ventilation,High,Resolved,2024-08-18
+SYN-0140,2024-08-09,College of Agriculture,Building D,D-101,kulang ang armchairs sa D-101,Furniture,High,In Progress,
+SYN-0141,2024-08-10,College of Business,Building E,E-106,roof leak in E-106 when it rains,Structural,Medium,Resolved,2024-08-19
+SYN-0142,2024-08-11,College of Computing,Building B,B-102,sira ang pultahan sa B-102,Structural,Medium,Resolved,2024-09-02
+SYN-0143,2024-08-11,College of Business,Building E,E-101,sira ang electric fan sa E-101,Ventilation,Low,Resolved,2024-08-19
+SYN-0144,2024-08-16,College of Education,Building A,A-103,walay display ang projector sa A-103,Audio-Visual,Low,Resolved,2024-09-01
+SYN-0145,2024-08-16,College of Business,Building E,E-101,walay kuryente ang outlet sa E-101,Electrical,Medium,In Progress,
+SYN-0146,2024-08-20,College of Business,Building E,E-108,kinahanglan i-repair sa E-108,Electrical,High,Resolved,2024-08-26
+SYN-0147,2024-08-22,College of Education,Building A,A-104,"problema sa A-104, palihug check",Other,Medium,Resolved,2024-08-27
+SYN-0148,2024-08-22,College of Business,Building E,E-108,blurry ang projector sa E-108,Audio-Visual,Low,Resolved,2024-09-12
+SYN-0149,2024-08-22,College of Computing,Building B,B-103,nahulog ang whiteboard sa B-103,Furniture,High,Resolved,2024-08-30
+SYN-0150,2024-08-24,College of Engineering,Building C,C-107,clogged sink near C-107,Plumbing,Medium,Resolved,2024-09-01
+SYN-0151,2024-08-25,College of Education,Building A,A-108,"problema sa A-108, palihug check",Other,Medium,Resolved,2024-08-31
+SYN-0152,2024-08-27,College of Education,Building A,A-108,"broken ceiling fan in A-108, init kaayo",Ventilation,Low,Resolved,2024-09-18
+SYN-0153,2024-09-03,College of Computing,Building B,B-104,sira ang lamesa sa teacher sa B-104,Furniture,Medium,Resolved,2024-09-21
+SYN-0154,2024-09-04,College of Agriculture,Building D,D-108,clogged sink near D-108,Plumbing,High,Resolved,2024-09-07
+SYN-0155,2024-09-05,College of Agriculture,Building D,D-104,"broken ceiling fan in D-104, init kaayo",Ventilation,Medium,Resolved,2024-09-12
+SYN-0156,2024-09-07,College of Engineering,Building C,C-105,ang aircon sa C-105 dili cold,Ventilation,Low,Resolved,2024-09-19
+SYN-0157,2024-09-08,College of Engineering,Building C,C-108,walay display ang projector sa C-108,Audio-Visual,Medium,In Progress,
+SYN-0158,2024-09-09,College of Computing,Building B,B-104,walay basurahan sa B-104,Other,High,In Progress,
+SYN-0159,2024-09-12,College of Education,Building A,A-108,nag-tulo ang atop sa A-108,Structural,Low,Resolved,2024-10-01
+SYN-0160,2024-09-12,College of Engineering,Building C,C-108,electric fan sa C-108 naghimo og kasaba,Ventilation,Low,Pending,
+SYN-0161,2024-09-12,College of Agriculture,Building D,D-106,baha ang CR sa D-106,Plumbing,High,Resolved,2024-09-18
+SYN-0162,2024-09-16,College of Agriculture,Building D,D-101,walay display ang projector sa D-101,Audio-Visual,Low,In Progress,
+SYN-0163,2024-10-01,College of Business,Building E,E-102,blurry ang projector sa E-102,Audio-Visual,Low,Resolved,2024-10-19
+SYN-0164,2024-10-03,College of Agriculture,Building D,D-108,dili ma-lock ang pultahan sa D-108,Structural,Low,Resolved,2024-10-27
+SYN-0165,2024-10-07,College of Education,Building A,A-107,walay display ang projector sa A-107,Audio-Visual,Medium,Pending,
+SYN-0166,2024-10-07,College of Agriculture,Building D,D-108,electric fan sa D-108 naghimo og kasaba,Ventilation,Medium,Resolved,2024-10-12
+SYN-0167,2024-10-07,College of Agriculture,Building D,D-108,dili mugana ang projector sa D-108,Audio-Visual,Medium,Resolved,2024-10-31
+SYN-0168,2024-10-10,College of Agriculture,Building D,D-108,walay kuryente ang outlet sa D-108,Structural,Low,Resolved,2024-10-23
+SYN-0169,2024-10-14,College of Agriculture,Building D,D-106,"init kaayo sa D-106, walay hangin",Ventilation,Low,In Progress,
+SYN-0170,2024-10-18,College of Computing,Building B,B-104,hugaw kaayo ang B-104,Other,Low,Resolved,2024-10-19
+SYN-0171,2024-10-19,College of Education,Building A,A-107,"init kaayo sa A-107, walay hangin",Ventilation,Medium,Resolved,2024-11-07
+SYN-0172,2024-10-21,College of Agriculture,Building D,D-108,sira ang flush sa CR sa D-108,Plumbing,Low,Pending,
+SYN-0173,2024-10-22,College of Education,Building A,A-107,"sira ang ilaw sa A-107, dili mosiga",Electrical,Medium,Resolved,2024-11-13
+SYN-0174,2024-10-25,College of Education,Building A,A-108,dili mulupad ang electric fan sa A-108,Ventilation,Low,Resolved,2024-11-07
+SYN-0175,2024-10-27,College of Agriculture,Building D,D-108,naguba ang armchair sa D-108,Furniture,High,Resolved,2024-11-04
+SYN-0176,2024-11-04,College of Engineering,Building C,C-103,ang aircon sa C-103 dili cold,Ventilation,Low,Resolved,2024-11-13
+SYN-0177,2024-11-05,College of Business,Building E,E-108,"broken ceiling fan in E-108, init kaayo",Ventilation,High,Resolved,2024-11-08
+SYN-0178,2024-11-05,College of Education,Building A,A-104,leaking faucet near A-104,Plumbing,High,Resolved,2024-11-07
+SYN-0179,2024-11-07,College of Education,Building A,A-106,blurry ang projector sa A-106,Audio-Visual,Low,In Progress,
+SYN-0180,2024-11-07,College of Agriculture,Building D,D-108,baha ang CR sa D-108,Plumbing,Low,Resolved,2024-11-22
+SYN-0181,2024-11-09,College of Business,Building E,E-106,dili mugana ang projector sa E-106,Audio-Visual,Low,Resolved,2024-11-19
+SYN-0182,2024-11-11,College of Agriculture,Building D,D-101,naay ipis sa D-101,Other,Low,Pending,
+SYN-0183,2024-11-17,College of Business,Building E,E-104,kulang ang armchairs sa E-104,Furniture,Low,Resolved,2024-12-02
+SYN-0184,2024-11-20,College of Engineering,Building C,C-106,dili mulupad ang electric fan sa C-106,Ventilation,High,Resolved,2024-11-22
+SYN-0185,2024-11-21,College of Education,Building A,A-108,kulang ang armchairs sa A-108,Furniture,Low,In Progress,
+SYN-0186,2024-11-23,College of Agriculture,Building D,D-101,nag-tulo ang atop sa D-101,Structural,High,Resolved,2024-12-01
+SYN-0187,2024-12-01,College of Engineering,Building C,C-101,sira ang electric fan sa C-101,Ventilation,Low,Pending,
+SYN-0188,2024-12-03,College of Education,Building A,A-108,blurry ang projector sa A-108,Audio-Visual,Low,In Progress,
+SYN-0189,2024-12-04,College of Business,Building E,E-104,electric fan sa E-104 naghimo og kasaba,Ventilation,Low,Resolved,2024-12-24
+SYN-0190,2024-12-04,College of Education,Building A,A-105,nag-tulo ang atop sa A-105,Structural,High,Pending,
+SYN-0191,2024-12-05,College of Business,Building E,E-106,nag-tulo ang atop sa E-106,Structural,Medium,Resolved,2024-12-11
+SYN-0192,2024-12-06,College of Business,Building E,E-101,palihug check sa E-101,Ventilation,Medium,Pending,
+SYN-0193,2024-12-09,College of Education,Building A,A-101,broken chair in A-101,Furniture,High,Resolved,2024-12-13
+SYN-0194,2024-12-13,College of Business,Building E,E-108,sira ang electric fan sa E-108,Ventilation,Low,Resolved,2025-01-01
+SYN-0195,2024-12-16,College of Agriculture,Building D,D-105,sira ang electric fan sa D-105,Ventilation,Low,Resolved,2024-12-25
+SYN-0196,2024-12-21,College of Engineering,Building C,C-101,ang HDMI cable sa C-101 naputol,Audio-Visual,Low,Resolved,2025-01-10
+SYN-0197,2024-12-23,College of Agriculture,Building D,D-105,busted light bulb in D-105,Electrical,Medium,Resolved,2025-01-10
+SYN-0198,2024-12-23,College of Engineering,Building C,C-101,busted light bulb in C-101,Electrical,Medium,Resolved,2025-01-12
+SYN-0199,2025-01-03,College of Education,Building A,A-107,"sira ang ilaw sa A-107, dili mosiga",Electrical,Medium,In Progress,
+SYN-0200,2025-01-04,College of Computing,Building B,B-103,sira ang electric fan sa B-103,Ventilation,High,Resolved,2025-01-07
+SYN-0201,2025-01-07,College of Computing,Building B,B-106,dili mulupad ang electric fan sa B-106,Other,Medium,Resolved,2025-01-20
+SYN-0202,2025-01-08,College of Education,Building A,A-107,sira sa A-107,Other,Low,In Progress,
+SYN-0203,2025-01-09,College of Engineering,Building C,C-102,"problema sa C-102, palihug check",Other,Medium,Resolved,2025-01-16
+SYN-0204,2025-01-10,College of Engineering,Building C,C-108,ang HDMI cable sa C-108 naputol,Audio-Visual,Medium,Resolved,2025-01-17
+SYN-0205,2025-01-10,College of Education,Building A,A-101,nag-spark ang switch sa A-101,Electrical,High,Resolved,2025-01-11
+SYN-0206,2025-01-14,College of Education,Building A,A-105,flickering lights sa A-105,Electrical,Low,Pending,
+SYN-0207,2025-01-15,College of Computing,Building B,B-104,baha ang CR sa B-104,Plumbing,Medium,Resolved,2025-02-06
+SYN-0208,2025-01-16,College of Agriculture,Building D,D-103,nag-tulo ang atop sa D-103,Structural,Low,Resolved,2025-01-21
+SYN-0209,2025-01-20,College of Engineering,Building C,C-108,gi-crack ang dingding sa C-108,Structural,High,Resolved,2025-01-24
+SYN-0210,2025-01-21,College of Education,Building A,A-107,electric fan sa A-107 naghimo og kasaba,Ventilation,Medium,Resolved,2025-02-04
+SYN-0211,2025-01-22,College of Agriculture,Building D,D-106,gi-crack ang dingding sa D-106,Structural,High,Resolved,2025-01-26
+SYN-0212,2025-01-25,College of Engineering,Building C,C-105,sira ang electric fan sa C-105,Ventilation,Low,In Progress,
+SYN-0213,2025-01-25,College of Education,Building A,A-101,ang aircon sa A-101 dili cold,Ventilation,Medium,Resolved,2025-02-11
+SYN-0214,2025-01-27,College of Computing,Building B,B-104,roof leak in B-104 when it rains,Structural,Medium,Resolved,2025-02-20
+SYN-0215,2025-02-03,College of Computing,Building B,B-101,busted light bulb in B-101,Electrical,Low,Resolved,2025-02-18
+SYN-0216,2025-02-04,College of Engineering,Building C,C-108,kinahanglan i-repair sa C-108,Furniture,Medium,In Progress,
+SYN-0217,2025-02-07,College of Engineering,Building C,C-103,gi-crack ang dingding sa C-103,Structural,Low,Resolved,2025-02-14
+SYN-0218,2025-02-08,College of Agriculture,Building D,D-106,walay basurahan sa D-106,Other,High,Resolved,2025-02-16
+SYN-0219,2025-02-11,College of Agriculture,Building D,D-105,"broken ceiling fan in D-105, init kaayo",Ventilation,Medium,Resolved,2025-03-05
+SYN-0220,2025-02-12,College of Agriculture,Building D,D-107,sira ang pultahan sa D-107,Structural,Medium,Resolved,2025-02-13
+SYN-0221,2025-02-12,College of Engineering,Building C,C-106,leaking faucet near C-106,Plumbing,High,Resolved,2025-02-17
+SYN-0222,2025-02-12,College of Agriculture,Building D,D-106,broken chair in D-106,Furniture,Low,Resolved,2025-02-20
+SYN-0223,2025-02-15,College of Computing,Building B,B-101,ang HDMI cable sa B-101 naputol,Audio-Visual,High,Resolved,2025-02-22
+SYN-0224,2025-02-15,College of Business,Building E,E-106,dili mulupad ang electric fan sa E-106,Ventilation,Low,Resolved,2025-02-26
+SYN-0225,2025-02-16,College of Engineering,Building C,C-104,naguba ang armchair sa C-104,Furniture,Medium,Resolved,2025-02-20
+SYN-0226,2025-02-20,College of Business,Building E,E-101,sira ang flush sa CR sa E-101,Plumbing,High,Pending,
+SYN-0227,2025-02-20,College of Computing,Building B,B-101,"broken ceiling fan in B-101, init kaayo",Ventilation,Low,Resolved,2025-03-11
+SYN-0228,2025-03-02,College of Business,Building E,E-101,loose desk legs sa E-101,Furniture,Medium,Resolved,2025-03-07
+SYN-0229,2025-03-09,College of Education,Building A,A-106,ang HDMI cable sa A-106 naputol,Audio-Visual,Low,Resolved,2025-03-25
+SYN-0230,2025-03-13,College of Education,Building A,A-104,electric fan sa A-104 naghimo og kasaba,Ventilation,Low,Resolved,2025-04-03
+SYN-0231,2025-03-14,College of Business,Building E,E-105,walay basurahan sa E-105,Other,Medium,Resolved,2025-03-20
+SYN-0232,2025-03-15,College of Business,Building E,E-104,naguba ang armchair sa E-104,Furniture,Low,Resolved,2025-04-07
+SYN-0233,2025-03-17,College of Business,Building E,E-102,electric fan sa E-102 naghimo og kasaba,Ventilation,Medium,In Progress,
+SYN-0234,2025-03-17,College of Engineering,Building C,C-106,"problema sa C-106, palihug check",Other,Low,Resolved,2025-04-01
+SYN-0235,2025-03-19,College of Education,Building A,A-106,sira sa A-106,Electrical,Low,Resolved,2025-04-04
+SYN-0236,2025-03-20,College of Engineering,Building C,C-105,flickering lights sa C-105,Electrical,Medium,Resolved,2025-03-27
+SYN-0237,2025-03-22,College of Business,Building E,E-104,naay ipis sa E-104,Other,Medium,Resolved,2025-04-09
+SYN-0238,2025-03-25,College of Computing,Building B,B-107,sira sa B-107,Electrical,Low,Resolved,2025-04-10
+SYN-0239,2025-03-26,College of Education,Building A,A-105,hugaw kaayo ang A-105,Other,Low,Resolved,2025-03-29
+SYN-0240,2025-04-02,College of Education,Building A,A-106,nag-spark ang switch sa A-106,Electrical,High,Resolved,2025-04-10
+SYN-0241,2025-04-04,College of Education,Building A,A-101,leaking faucet near A-101,Plumbing,High,Resolved,2025-04-05
+SYN-0242,2025-04-04,College of Computing,Building B,B-105,naguba ang armchair sa B-105,Furniture,Low,Resolved,2025-04-15
+SYN-0243,2025-04-07,College of Education,Building A,A-107,kulang ang armchairs sa A-107,Furniture,Medium,Resolved,2025-04-19
+SYN-0244,2025-04-07,College of Engineering,Building C,C-101,flickering lights sa C-101,Electrical,Low,Resolved,2025-04-26
+SYN-0245,2025-04-18,College of Education,Building A,A-106,sira ang electric fan sa A-106,Ventilation,Low,Resolved,2025-04-27
+SYN-0246,2025-04-19,College of Engineering,Building C,C-107,sira ang lamesa sa teacher sa C-107,Furniture,High,Resolved,2025-04-27
+SYN-0247,2025-04-20,College of Business,Building E,E-108,"init kaayo sa E-108, walay hangin",Ventilation,Low,In Progress,
+SYN-0248,2025-04-22,College of Engineering,Building C,C-107,palihug check sa C-107,Other,Low,Pending,
+SYN-0249,2025-04-25,College of Business,Building E,E-108,leaking faucet near E-108,Plumbing,High,Resolved,2025-04-30
+SYN-0250,2025-04-26,College of Engineering,Building C,C-103,walay display ang projector sa C-103,Audio-Visual,Medium,Resolved,2025-05-11
+SYN-0251,2025-05-02,College of Computing,Building B,B-107,busted light bulb in B-107,Electrical,High,Resolved,2025-05-04
+SYN-0252,2025-05-03,College of Education,Building A,A-101,walay kuryente ang outlet sa A-101,Electrical,Medium,In Progress,
+SYN-0253,2025-05-03,College of Education,Building A,A-103,sira ang lamesa sa teacher sa A-103,Furniture,Medium,Resolved,2025-05-25
+SYN-0254,2025-05-05,College of Computing,Building B,B-107,ang aircon sa B-107 dili cold,Ventilation,Medium,Resolved,2025-05-26
+SYN-0255,2025-05-10,College of Engineering,Building C,C-107,ang aircon sa C-107 dili cold,Ventilation,Medium,Resolved,2025-05-27
+SYN-0256,2025-05-13,College of Education,Building A,A-108,dili ma-lock ang pultahan sa A-108,Structural,Low,In Progress,
+SYN-0257,2025-05-17,College of Education,Building A,A-101,ang aircon sa A-101 dili cold,Ventilation,Low,Resolved,2025-05-23
+SYN-0258,2025-05-19,College of Education,Building A,A-106,hugaw kaayo ang A-106,Other,Low,Resolved,2025-06-12
+SYN-0259,2025-05-19,College of Business,Building E,E-108,kulang ang armchairs sa E-108,Ventilation,Low,Resolved,2025-05-26
+SYN-0260,2025-05-20,College of Computing,Building B,B-103,blurry ang projector sa B-103,Audio-Visual,Low,In Progress,
+SYN-0261,2025-05-20,College of Engineering,Building C,C-108,sira ang flush sa CR sa C-108,Plumbing,Medium,Resolved,2025-06-13
+SYN-0262,2025-05-22,College of Education,Building A,A-106,projector in A-106 no signal,Audio-Visual,Low,Resolved,2025-05-31
+SYN-0263,2025-05-25,College of Computing,Building B,B-108,kinahanglan i-repair sa B-108,Structural,Medium,In Progress,
+SYN-0264,2025-05-26,College of Education,Building A,A-108,walay display ang projector sa A-108,Audio-Visual,High,Resolved,2025-06-01
+SYN-0265,2025-06-02,College of Computing,Building B,B-104,kulang ang armchairs sa B-104,Furniture,Medium,Resolved,2025-06-05
+SYN-0266,2025-06-05,College of Business,Building E,E-105,sira ang speaker sa E-105,Audio-Visual,Low,Resolved,2025-06-11
+SYN-0267,2025-06-06,College of Education,Building A,A-106,"broken ceiling fan in A-106, init kaayo",Ventilation,Low,Resolved,2025-06-30
+SYN-0268,2025-06-09,College of Engineering,Building C,C-103,ang HDMI cable sa C-103 naputol,Audio-Visual,Medium,Resolved,2025-06-11
+SYN-0269,2025-06-11,College of Agriculture,Building D,D-101,"broken ceiling fan in D-101, init kaayo",Ventilation,Low,Pending,
+SYN-0270,2025-06-12,College of Education,Building A,A-106,"sira ang ilaw sa A-106, dili mosiga",Electrical,Low,Resolved,2025-06-22
+SYN-0271,2025-06-14,College of Agriculture,Building D,D-108,ang aircon sa D-108 dili cold,Ventilation,Medium,Pending,
+SYN-0272,2025-06-18,College of Agriculture,Building D,D-106,broken chair in D-106,Furniture,Medium,Resolved,2025-07-07
+SYN-0273,2025-06-22,College of Computing,Building B,B-104,"problema sa B-104, palihug check",Other,Medium,Resolved,2025-06-29
+SYN-0274,2025-06-27,College of Education,Building A,A-101,"broken ceiling fan in A-101, init kaayo",Ventilation,Low,In Progress,
+SYN-0275,2025-07-01,College of Agriculture,Building D,D-108,hugaw kaayo ang D-108,Other,Low,Resolved,2025-07-14
+SYN-0276,2025-07-02,College of Computing,Building B,B-104,sira ang electric fan sa B-104,Ventilation,Low,Resolved,2025-07-21
+SYN-0277,2025-07-06,College of Computing,Building B,B-104,busted light bulb in B-104,Audio-Visual,Low,Resolved,2025-07-23
+SYN-0278,2025-07-17,College of Agriculture,Building D,D-101,broken window glass in D-101,Structural,High,Resolved,2025-07-21
+SYN-0279,2025-08-05,College of Engineering,Building C,C-108,"sira ang ilaw sa C-108, dili mosiga",Electrical,Medium,Resolved,2025-08-15
+SYN-0280,2025-08-07,College of Computing,Building B,B-105,"problema sa B-105, palihug check",Other,Medium,Resolved,2025-08-14
+SYN-0281,2025-08-08,College of Computing,Building B,B-102,walay display ang projector sa B-102,Audio-Visual,Low,Resolved,2025-08-15
+SYN-0282,2025-08-08,College of Engineering,Building C,C-108,blurry ang projector sa C-108,Audio-Visual,Low,Resolved,2025-09-01
+SYN-0283,2025-08-09,College of Education,Building A,A-104,nahulog ang whiteboard sa A-104,Furniture,Medium,Resolved,2025-08-12
+SYN-0284,2025-08-09,College of Computing,Building B,B-105,loose desk legs sa B-105,Furniture,Low,Resolved,2025-09-02
+SYN-0285,2025-08-10,College of Engineering,Building C,C-103,blurry ang projector sa C-103,Audio-Visual,Medium,In Progress,
+SYN-0286,2025-08-10,College of Agriculture,Building D,D-107,sira sa D-107,Audio-Visual,Low,Resolved,2025-08-31
+SYN-0287,2025-08-11,College of Education,Building A,A-103,broken window glass in A-103,Structural,Low,Resolved,2025-08-12
+SYN-0288,2025-08-11,College of Engineering,Building C,C-103,"init kaayo sa C-103, walay hangin",Ventilation,Low,Resolved,2025-08-31
+SYN-0289,2025-08-13,College of Education,Building A,A-107,projector in A-107 no signal,Audio-Visual,High,Resolved,2025-08-19
+SYN-0290,2025-08-15,College of Education,Building A,A-103,naay ipis sa A-103,Other,Low,Resolved,2025-09-06
+SYN-0291,2025-08-18,College of Engineering,Building C,C-103,nag-spark ang switch sa C-103,Electrical,High,Resolved,2025-08-22
+SYN-0292,2025-08-18,College of Engineering,Building C,C-107,walay display ang projector sa C-107,Audio-Visual,High,Resolved,2025-08-23
+SYN-0293,2025-08-20,College of Business,Building E,E-102,blurry ang projector sa E-102,Audio-Visual,Low,In Progress,
+SYN-0294,2025-08-23,College of Computing,Building B,B-102,sira ang lamesa sa teacher sa B-102,Furniture,Low,In Progress,
+SYN-0295,2025-08-27,College of Engineering,Building C,C-108,ang aircon sa C-108 dili cold,Ventilation,Medium,Resolved,2025-09-19
+SYN-0296,2025-09-04,College of Agriculture,Building D,D-108,"problema sa D-108, palihug check",Other,Medium,Resolved,2025-09-10
+SYN-0297,2025-09-05,College of Computing,Building B,B-104,clogged sink near B-104,Plumbing,Low,Resolved,2025-09-22
+SYN-0298,2025-09-06,College of Agriculture,Building D,D-108,nag-spark ang switch sa D-108,Electrical,High,Resolved,2025-09-09
+SYN-0299,2025-09-07,College of Computing,Building B,B-108,ang HDMI cable sa B-108 naputol,Audio-Visual,Medium,Resolved,2025-09-28
+SYN-0300,2025-09-08,College of Engineering,Building C,C-101,roof leak in C-101 when it rains,Structural,High,In Progress,
+SYN-0301,2025-09-09,College of Engineering,Building C,C-108,leaking faucet near C-108,Plumbing,High,Resolved,2025-09-11
+SYN-0302,2025-09-09,College of Agriculture,Building D,D-107,ang aircon sa D-107 dili cold,Ventilation,Medium,Resolved,2025-09-26
+SYN-0303,2025-09-16,College of Education,Building A,A-103,"broken ceiling fan in A-103, init kaayo",Ventilation,Medium,In Progress,
+SYN-0304,2025-09-16,College of Computing,Building B,B-103,kinahanglan i-repair sa B-103,Other,Low,Resolved,2025-10-01
+SYN-0305,2025-09-17,College of Agriculture,Building D,D-108,electric fan sa D-108 naghimo og kasaba,Ventilation,Low,Resolved,2025-09-27
+SYN-0306,2025-09-18,College of Agriculture,Building D,D-107,walay kuryente ang outlet sa D-107,Electrical,Low,Resolved,2025-10-05
+SYN-0307,2025-09-20,College of Agriculture,Building D,D-108,sira ang speaker sa D-108,Audio-Visual,Medium,In Progress,
+SYN-0308,2025-09-21,College of Computing,Building B,B-104,roof leak in B-104 when it rains,Structural,High,Resolved,2025-09-24
+SYN-0309,2025-09-23,College of Engineering,Building C,C-108,broken window glass in C-108,Structural,Low,In Progress,
+SYN-0310,2025-09-26,College of Engineering,Building C,C-104,"broken ceiling fan in C-104, init kaayo",Ventilation,Low,Resolved,2025-10-04
+SYN-0311,2025-09-27,College of Engineering,Building C,C-104,sira sa C-104,Electrical,High,Pending,
+SYN-0312,2025-10-03,College of Education,Building A,A-102,busted light bulb in A-102,Electrical,Low,Resolved,2025-10-21
+SYN-0313,2025-10-04,College of Education,Building A,A-106,"problema sa A-106, palihug check",Other,Low,Resolved,2025-10-28
+SYN-0314,2025-10-05,College of Engineering,Building C,C-104,broken chair in C-104,Furniture,Low,Resolved,2025-10-23
+SYN-0315,2025-10-08,College of Agriculture,Building D,D-101,sira ang electric fan sa D-101,Ventilation,Low,Resolved,2025-10-27
+SYN-0316,2025-10-10,College of Computing,Building B,B-104,broken chair in B-104,Furniture,Low,Resolved,2025-11-03
+SYN-0317,2025-10-13,College of Education,Building A,A-108,baha ang CR sa A-108,Plumbing,Medium,Resolved,2025-10-14
+SYN-0318,2025-10-16,College of Computing,Building B,B-107,clogged sink near B-107,Plumbing,Medium,Resolved,2025-11-07
+SYN-0319,2025-10-16,College of Engineering,Building C,C-103,walay basurahan sa C-103,Other,Low,Resolved,2025-11-06
+SYN-0320,2025-10-18,College of Agriculture,Building D,D-101,busted light bulb in D-101,Electrical,Medium,Resolved,2025-10-28
+SYN-0321,2025-10-19,College of Business,Building E,E-103,nag-spark ang switch sa E-103,Electrical,Medium,Resolved,2025-10-28
+SYN-0322,2025-10-20,College of Education,Building A,A-102,ang aircon sa A-102 dili cold,Ventilation,Low,Pending,
+SYN-0323,2025-10-23,College of Education,Building A,A-106,loose desk legs sa A-106,Furniture,Medium,Resolved,2025-11-16
+SYN-0324,2025-11-01,College of Agriculture,Building D,D-108,ang outlet sa D-108 dili mugana,Electrical,Medium,Resolved,2025-11-08
+SYN-0325,2025-11-01,College of Computing,Building B,B-102,walay display ang projector sa B-102,Audio-Visual,Low,In Progress,
+SYN-0326,2025-11-02,College of Engineering,Building C,C-105,walay basurahan sa C-105,Other,Medium,Resolved,2025-11-24
+SYN-0327,2025-11-03,College of Agriculture,Building D,D-107,"init kaayo sa D-107, walay hangin",Ventilation,Low,Resolved,2025-11-08
+SYN-0328,2025-11-06,College of Education,Building A,A-105,problema sa A-105,Ventilation,Low,Resolved,2025-11-22
+SYN-0329,2025-11-08,College of Agriculture,Building D,D-107,broken window glass in D-107,Structural,Low,In Progress,
+SYN-0330,2025-11-09,College of Engineering,Building C,C-103,palihug check sa C-103,Ventilation,Medium,Resolved,2025-11-12
+SYN-0331,2025-11-10,College of Business,Building E,E-105,sira ang lamesa sa teacher sa E-105,Furniture,Medium,Resolved,2025-11-27
+SYN-0332,2025-11-10,College of Engineering,Building C,C-106,sira ang pultahan sa C-106,Structural,Medium,Resolved,2025-12-04
+SYN-0333,2025-11-11,College of Agriculture,Building D,D-107,baha ang CR sa D-107,Plumbing,High,Resolved,2025-11-12
+SYN-0334,2025-11-13,College of Engineering,Building C,C-108,naguba ang armchair sa C-108,Furniture,Low,Resolved,2025-11-26
+SYN-0335,2025-11-14,College of Education,Building A,A-107,electric fan sa A-107 naghimo og kasaba,Ventilation,Medium,Resolved,2025-12-06
+SYN-0336,2025-11-15,College of Agriculture,Building D,D-108,dili mulupad ang electric fan sa D-108,Ventilation,Medium,Resolved,2025-11-16
+SYN-0337,2025-11-15,College of Education,Building A,A-101,electric fan sa A-101 naghimo og kasaba,Ventilation,Low,Pending,
+SYN-0338,2025-11-18,College of Engineering,Building C,C-108,walay basurahan sa C-108,Ventilation,Low,Resolved,2025-12-11
+SYN-0339,2025-11-21,College of Education,Building A,A-107,flickering lights sa A-107,Electrical,Low,Resolved,2025-11-25
+SYN-0340,2025-11-22,College of Computing,Building B,B-104,walay display ang projector sa B-104,Audio-Visual,Low,Resolved,2025-12-14
+SYN-0341,2025-11-22,College of Business,Building E,E-102,nag-agas ang gripo sa CR duol sa E-102,Plumbing,Medium,Resolved,2025-12-01
+SYN-0342,2025-11-22,College of Engineering,Building C,C-105,naguba ang armchair sa C-105,Furniture,Low,Resolved,2025-11-28
+SYN-0343,2025-11-24,College of Engineering,Building C,C-102,broken window glass in C-102,Structural,Medium,Resolved,2025-12-15
+SYN-0344,2025-11-26,College of Education,Building A,A-107,projector in A-107 no signal,Audio-Visual,Medium,In Progress,
+SYN-0345,2025-12-02,College of Business,Building E,E-108,"init kaayo sa E-108, walay hangin",Audio-Visual,Low,Resolved,2025-12-07
+SYN-0346,2025-12-02,College of Agriculture,Building D,D-107,broken window glass in D-107,Structural,High,Resolved,2025-12-06
+SYN-0347,2025-12-04,College of Agriculture,Building D,D-108,walay kuryente ang outlet sa D-108,Electrical,Medium,Resolved,2025-12-10
+SYN-0348,2025-12-06,College of Engineering,Building C,C-105,sira ang flush sa CR sa C-105,Audio-Visual,High,Resolved,2025-12-13
+SYN-0349,2025-12-06,College of Education,Building A,A-103,walay basurahan sa A-103,Other,Medium,Resolved,2025-12-25
+SYN-0350,2025-12-07,College of Agriculture,Building D,D-108,"broken ceiling fan in D-108, init kaayo",Ventilation,Low,Pending,
+SYN-0351,2025-12-08,College of Education,Building A,A-105,busted light bulb in A-105,Electrical,High,Resolved,2025-12-11
+SYN-0352,2025-12-08,College of Business,Building E,E-107,"sira ang ilaw sa E-107, dili mosiga",Electrical,Medium,Resolved,2025-12-19
+SYN-0353,2025-12-08,College of Education,Building A,A-103,ang aircon sa A-103 dili cold,Ventilation,Low,Resolved,2026-01-01
+SYN-0354,2025-12-09,College of Computing,Building B,B-104,"init kaayo sa B-104, walay hangin",Ventilation,Low,Resolved,2025-12-19
+SYN-0355,2025-12-13,College of Education,Building A,A-104,loose desk legs sa A-104,Furniture,Medium,Resolved,2025-12-31
+SYN-0356,2025-12-14,College of Agriculture,Building D,D-105,dili mulupad ang electric fan sa D-105,Ventilation,Low,Resolved,2025-12-16
+SYN-0357,2025-12-15,College of Education,Building A,A-107,dili mulupad ang electric fan sa A-107,Ventilation,High,Resolved,2025-12-19
+SYN-0358,2025-12-16,College of Computing,Building B,B-104,hugaw kaayo ang B-104,Other,Low,Resolved,2025-12-22
+SYN-0359,2025-12-19,College of Engineering,Building C,C-105,nag-tulo ang atop sa C-105,Structural,High,Resolved,2025-12-24
+SYN-0360,2025-12-22,College of Education,Building A,A-101,ang HDMI cable sa A-101 naputol,Audio-Visual,Low,Resolved,2025-12-26
+SYN-0361,2025-12-23,College of Agriculture,Building D,D-105,walay basurahan sa D-105,Other,Low,Resolved,2026-01-03
+SYN-0362,2025-12-25,College of Engineering,Building C,C-104,leaking faucet near C-104,Plumbing,Medium,Resolved,2026-01-01
+SYN-0363,2025-12-26,College of Education,Building A,A-104,dili mugana ang projector sa A-104,Audio-Visual,Medium,Resolved,2026-01-06
+SYN-0364,2025-12-26,College of Computing,Building B,B-104,problema sa B-104,Furniture,Medium,Pending,
+SYN-0365,2025-12-26,College of Computing,Building B,B-103,nag-agas ang gripo sa CR duol sa B-103,Plumbing,Medium,Pending,
+SYN-0366,2025-12-27,College of Agriculture,Building D,D-103,sira ang flush sa CR sa D-103,Plumbing,Low,Resolved,2026-01-09
+SYN-0367,2026-01-02,College of Education,Building A,A-101,gi-crack ang dingding sa A-101,Structural,Medium,Resolved,2026-01-10
+SYN-0368,2026-01-02,College of Education,Building A,A-105,walay display ang projector sa A-105,Audio-Visual,Medium,Resolved,2026-01-15
+SYN-0369,2026-01-05,College of Engineering,Building C,C-107,"problema sa C-107, palihug check",Other,High,In Progress,
+SYN-0370,2026-01-14,College of Engineering,Building C,C-103,loose desk legs sa C-103,Furniture,Low,Resolved,2026-01-25
+SYN-0371,2026-01-15,College of Computing,Building B,B-105,dili mugana ang projector sa B-105,Audio-Visual,Medium,Resolved,2026-01-25
+SYN-0372,2026-01-19,College of Education,Building A,A-106,sira ang pultahan sa A-106,Structural,Medium,Resolved,2026-02-10
+SYN-0373,2026-01-19,College of Education,Building A,A-108,problema sa A-108,Ventilation,Medium,Resolved,2026-02-06
+SYN-0374,2026-01-23,College of Education,Building A,A-105,busted light bulb in A-105,Plumbing,Low,In Progress,
+SYN-0375,2026-01-26,College of Computing,Building B,B-102,busted light bulb in B-102,Electrical,Low,Resolved,2026-02-18
+SYN-0376,2026-01-26,College of Engineering,Building C,C-104,naguba ang armchair sa C-104,Furniture,High,Resolved,2026-01-27
+SYN-0377,2026-02-01,College of Education,Building A,A-106,roof leak in A-106 when it rains,Other,Low,Pending,
+SYN-0378,2026-02-03,College of Education,Building A,A-108,baha ang CR sa A-108,Plumbing,High,Resolved,2026-02-06
+SYN-0379,2026-02-03,College of Engineering,Building C,C-107,roof leak in C-107 when it rains,Structural,High,In Progress,
+SYN-0380,2026-02-04,College of Engineering,Building C,C-103,nag-agas ang gripo sa CR duol sa C-103,Plumbing,High,In Progress,
+SYN-0381,2026-02-05,College of Education,Building A,A-107,dili ma-lock ang pultahan sa A-107,Structural,Medium,Resolved,2026-03-01
+SYN-0382,2026-02-08,College of Computing,Building B,B-106,sira ang electric fan sa B-106,Ventilation,Medium,Pending,
+SYN-0383,2026-02-16,College of Business,Building E,E-108,clogged sink near E-108,Plumbing,Medium,Pending,
+SYN-0384,2026-02-19,College of Agriculture,Building D,D-103,sira ang flush sa CR sa D-103,Plumbing,High,Resolved,2026-02-23
+SYN-0385,2026-02-23,College of Agriculture,Building D,D-105,sira ang pultahan sa D-105,Structural,Medium,Resolved,2026-03-05
+SYN-0386,2026-03-01,College of Engineering,Building C,C-103,blurry ang projector sa C-103,Audio-Visual,High,Resolved,2026-03-10
+SYN-0387,2026-03-02,College of Business,Building E,E-106,dili mulupad ang electric fan sa E-106,Ventilation,High,Resolved,2026-03-09
+SYN-0388,2026-03-04,College of Education,Building A,A-103,nahulog ang whiteboard sa A-103,Furniture,Low,Resolved,2026-03-28
+SYN-0389,2026-03-05,College of Engineering,Building C,C-106,nag-tulo ang atop sa C-106,Structural,High,Resolved,2026-03-10
+SYN-0390,2026-03-09,College of Business,Building E,E-106,palihug check sa E-106,Electrical,High,Resolved,2026-03-13
+SYN-0391,2026-03-09,College of Business,Building E,E-104,sira ang electric fan sa E-104,Ventilation,Medium,Resolved,2026-03-10
+SYN-0392,2026-03-10,College of Agriculture,Building D,D-107,sira ang electric fan sa D-107,Ventilation,Medium,Resolved,2026-03-31
+SYN-0393,2026-03-20,College of Engineering,Building C,C-103,"sira ang ilaw sa C-103, dili mosiga",Electrical,Medium,Resolved,2026-03-27
+SYN-0394,2026-03-20,College of Computing,Building B,B-104,"init kaayo sa B-104, walay hangin",Ventilation,Low,In Progress,
+SYN-0395,2026-03-20,College of Business,Building E,E-106,dili mugana ang projector sa E-106,Audio-Visual,Medium,Resolved,2026-04-10
+SYN-0396,2026-03-22,College of Engineering,Building C,C-105,"broken ceiling fan in C-105, init kaayo",Ventilation,Medium,Resolved,2026-04-04
+SYN-0397,2026-03-23,College of Engineering,Building C,C-103,"init kaayo sa C-103, walay hangin",Ventilation,Medium,Resolved,2026-03-28
+SYN-0398,2026-03-24,College of Engineering,Building C,C-106,sira ang flush sa CR sa C-106,Plumbing,Medium,Resolved,2026-04-04
+SYN-0399,2026-03-25,College of Business,Building E,E-104,nag-spark ang switch sa E-104,Electrical,High,Resolved,2026-03-30
+SYN-0400,2026-04-04,College of Computing,Building B,B-108,nahulog ang whiteboard sa B-108,Furniture,High,In Progress,
+SYN-0401,2026-04-17,College of Agriculture,Building D,D-103,roof leak in D-103 when it rains,Structural,Medium,Resolved,2026-04-30
+SYN-0402,2026-04-19,College of Computing,Building B,B-103,walay kuryente ang outlet sa B-103,Electrical,Low,Resolved,2026-05-06
+SYN-0403,2026-04-20,College of Computing,Building B,B-104,kulang ang armchairs sa B-104,Furniture,Low,Resolved,2026-05-10
+SYN-0404,2026-04-23,College of Computing,Building B,B-103,palihug check sa B-103,Ventilation,High,Pending,
+SYN-0405,2026-04-23,College of Computing,Building B,B-105,problema sa B-105,Audio-Visual,Medium,Resolved,2026-05-17
+SYN-0406,2026-04-24,College of Computing,Building B,B-103,dili mugana ang projector sa B-103,Audio-Visual,Low,In Progress,
+SYN-0407,2026-04-25,College of Computing,Building B,B-106,"problema sa B-106, palihug check",Other,Low,Resolved,2026-04-30
+SYN-0408,2026-04-26,College of Business,Building E,E-104,sira ang lamesa sa teacher sa E-104,Furniture,Low,In Progress,
+SYN-0409,2026-04-26,College of Computing,Building B,B-104,broken window glass in B-104,Structural,Low,Pending,
+SYN-0410,2026-05-01,College of Engineering,Building C,C-106,dili mulupad ang electric fan sa C-106,Ventilation,Low,In Progress,
+SYN-0411,2026-05-05,College of Engineering,Building C,C-105,dili mulupad ang electric fan sa C-105,Ventilation,Low,Resolved,2026-05-07
+SYN-0412,2026-05-07,College of Computing,Building B,B-101,"init kaayo sa B-101, walay hangin",Ventilation,High,Resolved,2026-05-13
+SYN-0413,2026-05-08,College of Engineering,Building C,C-106,walay kuryente ang outlet sa C-106,Electrical,Low,Pending,
+SYN-0414,2026-05-16,College of Engineering,Building C,C-105,flickering lights sa C-105,Electrical,Low,Resolved,2026-05-21
+SYN-0415,2026-05-17,College of Education,Building A,A-108,hugaw kaayo ang A-108,Other,Medium,Resolved,2026-05-29
+SYN-0416,2026-05-17,College of Engineering,Building C,C-101,sira ang speaker sa C-101,Audio-Visual,Low,Resolved,2026-05-23
+SYN-0417,2026-05-22,College of Engineering,Building C,C-105,dili mugana ang projector sa C-105,Audio-Visual,Low,In Progress,
+SYN-0418,2026-06-02,College of Computing,Building B,B-107,projector in B-107 no signal,Audio-Visual,Medium,Resolved,2026-06-04
+SYN-0419,2026-06-03,College of Computing,Building B,B-107,kinahanglan i-repair sa B-107,Electrical,Medium,Resolved,2026-06-09
+SYN-0420,2026-06-04,College of Business,Building E,E-108,sira sa E-108,Structural,Low,Resolved,2026-06-06
+SYN-0421,2026-06-07,College of Engineering,Building C,C-107,electric fan sa C-107 naghimo og kasaba,Ventilation,Low,In Progress,
+SYN-0422,2026-06-11,College of Computing,Building B,B-103,electric fan sa B-103 naghimo og kasaba,Ventilation,Low,Resolved,2026-06-13
+SYN-0423,2026-06-11,College of Agriculture,Building D,D-101,broken window glass in D-101,Structural,Medium,Resolved,2026-06-13
+SYN-0424,2026-06-16,College of Engineering,Building C,C-102,naguba ang armchair sa C-102,Furniture,Medium,Resolved,2026-07-03
+SYN-0425,2026-06-19,College of Agriculture,Building D,D-101,electric fan sa D-101 naghimo og kasaba,Ventilation,Medium,Resolved,2026-07-08
+SYN-0426,2026-06-20,College of Computing,Building B,B-103,flickering lights sa B-103,Electrical,Medium,Resolved,2026-07-11
+SYN-0427,2026-06-25,College of Engineering,Building C,C-107,busted light bulb in C-107,Electrical,Low,In Progress,
+SYN-0428,2026-07-02,College of Computing,Building B,B-106,"broken ceiling fan in B-106, init kaayo",Ventilation,Medium,In Progress,
+SYN-0429,2026-07-15,College of Engineering,Building C,C-101,broken window glass in C-101,Structural,Medium,Resolved,2026-07-19
+SYN-0430,2026-07-18,College of Agriculture,Building D,D-108,baha ang CR sa D-108,Plumbing,High,Resolved,2026-07-25
+SYN-0431,2026-07-22,College of Education,Building A,A-108,broken chair in A-108,Furniture,Low,Resolved,2026-08-04
+SYN-0432,2026-07-22,College of Education,Building A,A-106,sira ang electric fan sa A-106,Electrical,Low,Pending,
+SYN-0433,2026-07-22,College of Computing,Building B,B-104,walay display ang projector sa B-104,Audio-Visual,Low,Resolved,2026-08-05
+SYN-0434,2026-07-25,College of Business,Building E,E-106,sira ang electric fan sa E-106,Ventilation,Low,Pending,
+SYN-0435,2026-07-27,College of Computing,Building B,B-108,nahulog ang whiteboard sa B-108,Furniture,Medium,Resolved,2026-08-18
