@@ -17,8 +17,7 @@ from analysis import (build_report_html, category_trend, confusion, load_data, m
 st.set_page_config(page_title="ADSSU Facility Issue Dashboard", layout="wide")
 st.title("Classroom Facility Issue Dashboard")
 st.caption("Agusan del Sur State University | Pattern Mining and Maintenance Prioritization")
-st.warning("PROTOTYPE: this dashboard currently uses SYNTHETIC sample data, not real ADSSU records. "
-           "Results shown are for demonstration of the system design only.")
+
 
 REQUIRED = ["report_id", "date_reported", "college", "building", "room",
             "issue_description", "issue_category", "priority", "status", "date_resolved"]
